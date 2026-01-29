@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swati Darekar | Web & Software Developer</title>
+  <!-- GitHub Pages Ready: Single-file static site -->
+  <meta name="description" content="Swati Darekar – Web & Software Developer skilled in HTML, CSS, JavaScript, PHP, Python, and MySQL." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #1f4fd8;
+      --dark: #1f2937;
+      --light: #f9fafb;
+      --gray: #6b7280;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), #3b82f6);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: var(--primary);
+    }
+
+    .about p {
+      max-width: 850px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background: #fff;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+
+    .project h3 {
+      margin-bottom: 10px;
+    }
+
+    .project span {
+      font-size: 0.9rem;
+      color: var(--gray);
+    }
+
+    .experience, .education {
+      background: #fff;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+      margin-bottom: 25px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    footer a {
+      color: #93c5fd;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Swati Darekar</h1>
+    <p>Web & Software Developer | Python • JavaScript • PHP • MySQL</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a motivated Web and Software Developer with a strong academic background in Information Technology. 
+      I enjoy building responsive web applications, backend systems, and AI-powered tools. 
+      I am currently pursuing my M.Sc. in IT and actively seeking opportunities where I can contribute, learn, and grow.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><strong>Programming</strong><br>Python, JavaScript, SQL</div>
+      <div class="skill-card"><strong>Web</strong><br>HTML, CSS, PHP</div>
+      <div class="skill-card"><strong>Database</strong><br>MySQL</div>
+      <div class="skill-card"><strong>Tools</strong><br>Git, GitHub</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section>
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <h3>ATS Resume Expert</h3>
+        <span>Python | Streamlit | Gemini AI</span>
+        <p>
+          AI-powered web application that analyzes resumes against job descriptions, 
+          calculates ATS match scores, and provides improvement feedback.
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Canteen Management System</h3>
+        <span>PHP | MySQL | HTML | CSS</span>
+        <p>
+          Web-based system to automate order management, inventory tracking, and billing 
+          with a user-friendly interface.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Experience</h2>
+    <div class="experience">
+      <strong>Web Developer Intern – Patel Infotech Services</strong><br>
+      <span>Jan 2025 – Present</span>
+      <ul>
+        <li>Developed responsive web interfaces and backend modules</li>
+        <li>Worked with Git and GitHub for version control</li>
+        <li>Debugged and optimized application code</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Education</h2>
+    <div class="education">
+      <strong>M.Sc. in Information Technology</strong><br>
+      S.K. Somaiya College, Mumbai<br>
+      GPA: 10.00 (till Sem 3) | Expected 2026
+    </div>
+
+    <div class="education">
+      <strong>B.Sc. in Information Technology</strong><br>
+      R.K. Talreja College, Mumbai<br>
+      GPA: 9.30 | 2022 – 2024
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Swati Darekar</p>
+    <p>
+      <a href="https://github.com/Swati0629" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/swati-darekar-2a67bb25a" target="_blank">LinkedIn</a> |
+      <a href="mailto:swati.darekar@somaiya.edu">Email</a>
+    </p>
+  </footer>
+
+</body>
+</html>
